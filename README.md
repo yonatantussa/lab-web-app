@@ -10,25 +10,9 @@ This project is a Flask-based web application designed for managing and monitori
 
 **IP Subnet Calculator**: Users can calculate subnet information based on IP address and subnet mask represented in CIDR notation.
 
-![unnamed](https://github.com/user-attachments/assets/7d667bd2-c9ec-4204-ab8d-2d767ad6f77e)
+![Image](https://github.com/user-attachments/assets/7d667bd2-c9ec-4204-ab8d-2d767ad6f77e)
 
-## Project Structure
-
-lab-webpage/<br/>
-│<br/>
-├── static/<br/>
-│ └── (Static files like CSS, JS, images)<br/>
-│<br/>
-├── templates/<br/>
-│ ├── base.html<br/>
-│ ├── feed.html<br/>
-│ ├── index.html<br/>
-│ ├── network.html<br/>
-│ └── power.html<br/>
-│<br/>
-├── app.py<br/>
-├── README.md<br/>
-└── requirements.txt<br/>
+[Demo](https://drive.google.com/file/d/13_cXs-LBJV2XqKavC2csWPetuHBzhdVg/view?usp=sharing)
 
 ## Relay Functions
 * get_relay_info: Fetches relay information from the given base URL and relay number.
